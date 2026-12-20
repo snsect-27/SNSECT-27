@@ -101,7 +101,7 @@ export const REGISTRATION_POLICIES = [
   },
   {
     title: "Registration Timelines & Norms",
-    content: "All author registrations must be completed and confirmed strictly before the designated deadline (20 January 2027). Terms and conditions are governed by relevant governmental and institutional norms and may be subject to revision."
+    content: "All author registrations must be completed and confirmed strictly before the designated deadline (05 February 2027). Terms and conditions are governed by relevant governmental and institutional norms and may be subject to revision."
   },
   {
     title: "Grievances & Payment Inquiries",
