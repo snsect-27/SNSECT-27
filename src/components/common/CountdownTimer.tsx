@@ -19,7 +19,7 @@ interface TimeRemaining {
 export const CountdownTimer: React.FC<CountdownTimerProps> = ({
   targetIsoDate,
   label = "Submission Deadline",
-  sublabel = "15 December 2026",
+  sublabel = "15 January 2027",
   theme = 'dark'
 }) => {
   const calculateTime = (): TimeRemaining => {

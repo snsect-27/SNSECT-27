@@ -22,8 +22,8 @@ export const IMPORTANT_DATES: TimelineEvent[] = [
   {
     id: "submission-deadline",
     title: "Paper Submission Deadline",
-    dateStr: "15 December 2026",
-    isoDate: "2026-12-15T23:59:59+05:30",
+    dateStr: "15 January 2027",
+    isoDate: "2027-01-15T23:59:59+05:30",
     description: "Strict deadline for submitting full research manuscripts for double-blind peer review.",
     status: "active",
     badgeText: "Critical Deadline",
@@ -32,8 +32,8 @@ export const IMPORTANT_DATES: TimelineEvent[] = [
   {
     id: "acceptance-notification",
     title: "Acceptance Notification",
-    dateStr: "31 December 2026",
-    isoDate: "2026-12-31T23:59:59+05:30",
+    dateStr: "25 January 2027",
+    isoDate: "2027-01-25T23:59:59+05:30",
     description: "Notification of review outcomes and acceptance letters dispatched via email.",
     status: "upcoming",
     badgeText: "Review Outcome"
@@ -50,8 +50,8 @@ export const IMPORTANT_DATES: TimelineEvent[] = [
   {
     id: "crc-submission",
     title: "Camera Ready Copy Submission",
-    dateStr: "25 January 2027",
-    isoDate: "2027-01-25T23:59:59+05:30",
+    dateStr: "15 February 2027",
+    isoDate: "2027-02-15T23:59:59+05:30",
     description: "Submission of final camera-ready manuscripts with consent forms.",
     status: "upcoming",
     badgeText: "Final CRC"
@@ -59,8 +59,8 @@ export const IMPORTANT_DATES: TimelineEvent[] = [
   {
     id: "registration-deadline",
     title: "Registration Deadline",
-    dateStr: "30 January 2027",
-    isoDate: "2027-01-30T23:59:59+05:30",
+    dateStr: "05 February 2027",
+    isoDate: "2027-02-05T23:59:59+05:30",
     description: "Final date for author conference registration and payment confirmation.",
     status: "upcoming",
     badgeText: "Final Registration",

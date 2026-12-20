@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ChevronRight } from 'lucide-react';
+import { Menu, X, ChevronRight, Megaphone } from 'lucide-react';
 import { CONFERENCE_INFO } from '../../data/conference';
 import { CONFIG } from '../../data/config';
 import { CTAButton } from '../common/CTAButton';
@@ -57,6 +57,41 @@ export const Navbar: React.FC = () => {
           : 'bg-navy-950/90 backdrop-blur-md border-b border-white/10'
       }`}
     >
+      {/* Scrolling Announcement Banner */}
+      <div className="marquee-wrapper w-full h-11 bg-gradient-to-r from-[#b8963e] via-[#e2c268] to-[#b8963e] text-[#091322] overflow-hidden flex items-center border-b border-[#8c6f24]/50 shadow-[0_2px_12px_rgba(201,168,76,0.35)]">
+        <div className="marquee-mask w-full overflow-hidden">
+          <div className="marquee-track">
+            {[0, 1].map((dup) => (
+              <div key={dup} className="flex items-center shrink-0">
+                {[0, 1, 2].map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center gap-3 px-10 text-sm sm:text-[15px] font-semibold tracking-wide whitespace-nowrap"
+                  >
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#091322] text-[#f3d688] text-[11px] font-extrabold uppercase tracking-wider shadow-sm">
+                      <span className="relative flex h-2 w-2">
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#f3d688] opacity-75" />
+                        <span className="relative inline-flex rounded-full h-2 w-2 bg-[#e8c872]" />
+                      </span>
+                      <Megaphone className="w-3.5 h-3.5 text-[#e8c872] shrink-0" />
+                      Notice
+                    </span>
+                    <span className="text-[#091322]">
+                      Submission deadline has been extended till{' '}
+                      <strong className="font-extrabold underline decoration-[#091322]/40 underline-offset-4">
+                        15th January 2027
+                      </strong>
+                      .
+                    </span>
+                    <span className="text-[#091322]/50 ml-4">✦</span>
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
       <div className="max-w-[1480px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="flex items-center justify-between gap-6 h-[68px] lg:h-[72px]">
           

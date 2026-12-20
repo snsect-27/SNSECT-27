@@ -8,7 +8,7 @@ export const Hero: React.FC = () => {
     <section
       id="hero"
       className="relative text-white overflow-hidden border-b border-white/10 bg-slate-950"
-      style={{ paddingTop: '72px' }}
+      style={{ paddingTop: '116px' }}
     >
       {/* Background image with gradient depth */}
       <div
